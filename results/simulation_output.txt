@@ -1,0 +1,65 @@
+@15ns:(report note): Time: 0s, HR: 88 BPM
+@25ns:(report note): Time: 1s, HR: 77 BPM
+@35ns:(report note): Time: 2s, HR: 84 BPM
+@45ns:(report note): Time: 3s, HR: 77 BPM
+@55ns:(report note): Time: 4s, HR: 68 BPM
+@65ns:(report note): Time: 5s, HR: 73 BPM
+@75ns:(report note): Time: 6s, HR: 72 BPM
+@85ns:(report note): Time: 7s, HR: 87 BPM
+@95ns:(report note): Time: 8s, HR: 77 BPM
+@105ns:(report note): Time: 9s, HR: 73 BPM
+@115ns:(report note): Time: 10s, HR: 67 BPM
+@125ns:(report note): Time: 11s, HR: 107 BPM - Abnormal Rate Detected!
+@135ns:(report note): Time: 12s, HR: 79 BPM
+@145ns:(report note): Time: 13s, HR: 60 BPM
+@155ns:(report note): Time: 14s, HR: 89 BPM
+@165ns:(report note): Time: 15s, HR: 73 BPM
+@175ns:(report note): Time: 16s, HR: 102 BPM - Abnormal Rate Detected!
+@185ns:(report note): Time: 17s, HR: 70 BPM
+@195ns:(report note): Time: 18s, HR: 87 BPM
+@205ns:(report note): Time: 19s, HR: 68 BPM
+@215ns:(report note): Time: 20s, HR: 79 BPM
+@225ns:(report note): Time: 21s, HR: 63 BPM
+@235ns:(report note): Time: 22s, HR: 80 BPM
+@245ns:(report note): Time: 23s, HR: 85 BPM
+@255ns:(report note): Time: 24s, HR: 80 BPM
+@265ns:(report note): Time: 25s, HR: 75 BPM
+@275ns:(report note): Time: 26s, HR: 92 BPM
+@285ns:(report note): Time: 27s, HR: 83 BPM
+@295ns:(report note): Time: 28s, HR: 87 BPM
+@305ns:(report note): Time: 29s, HR: 59 BPM - Abnormal Rate Detected!
+@315ns:(report note): Time: 30s, HR: 92 BPM
+@325ns:(report note): Time: 31s, HR: 104 BPM - Abnormal Rate Detected!
+@335ns:(report note): Time: 32s, HR: 82 BPM
+@345ns:(report note): Time: 33s, HR: 73 BPM
+@355ns:(report note): Time: 34s, HR: 82 BPM
+@365ns:(report note): Time: 35s, HR: 82 BPM
+@375ns:(report note): Time: 36s, HR: 83 BPM
+@385ns:(report note): Time: 37s, HR: 78 BPM
+@395ns:(report note): Time: 38s, HR: 82 BPM
+@405ns:(report note): Time: 39s, HR: 57 BPM - Abnormal Rate Detected!
+@415ns:(report note): Time: 40s, HR: 72 BPM
+@425ns:(report note): Time: 41s, HR: 72 BPM
+@435ns:(report note): Time: 42s, HR: 72 BPM
+@445ns:(report note): Time: 43s, HR: 68 BPM
+@455ns:(report note): Time: 44s, HR: 80 BPM
+@465ns:(report note): Time: 45s, HR: 89 BPM
+@475ns:(report note): Time: 46s, HR: 70 BPM
+@485ns:(report note): Time: 47s, HR: 72 BPM
+@495ns:(report note): Time: 48s, HR: 80 BPM
+@505ns:(report note): Time: 49s, HR: 72 BPM
+@515ns:(report note): Time: 50s, HR: 87 BPM
+@525ns:(report note): Time: 51s, HR: 58 BPM - Abnormal Rate Detected!
+@535ns:(report note): Time: 52s, HR: 80 BPM
+@545ns:(report note): Time: 53s, HR: 73 BPM
+@555ns:(report note): Time: 54s, HR: 83 BPM
+@565ns:(report note): Time: 55s, HR: 83 BPM
+@575ns:(report note): Time: 56s, HR: 88 BPM
+@585ns:(report note): Time: 57s, HR: 70 BPM
+@595ns:(report note): Time: 58s, HR: 83 BPM
+@605ns:(report note): Time: 59s, HR: 83 BPM
+@605ns:(report note): Average HR: 79 BPM
+@605ns:(report note): Max HR: 107 BPM
+@605ns:(report note): Min HR: 57 BPM
+@605ns:(report note): HRV (avg diff): 12 BPM
+@605ns:(report note): Data saved to heart_rate_data.csv
